@@ -1,0 +1,92 @@
+---
+title: "IBM 3202 Portfolio Presentation"
+subtitle: "Business, Marketing Analytics, and Professional Development"
+author: "Antonio Rodriquez"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    incremental: true
+---
+
+## About Me
+
+- Business student at Cal Poly Pomona
+- Interested in finance, banking, customer experience, and marketing analytics
+- Building skills in professional communication, data tools, and portfolio presentation
+
+## Website Purpose
+
+This portfolio website is designed for prospective employers who want to understand my:
+
+- Background
+- Career goals
+- Technical projects
+- Business skills
+- Professional strengths
+
+## IBM 3202 Skills
+
+- Google Analytics 4
+- BigQuery basics
+- Looker Studio dashboards
+- Quarto website development
+- RStudio and reproducible reports
+- Marketing analytics concepts
+
+## Google Analytics 4
+
+GA4 helps businesses understand digital customer behavior through event-based tracking.
+
+Important GA4 concepts include:
+
+- Accounts
+- Properties
+- Data streams
+- Events
+- Key events
+
+## Dashboard Thinking
+
+A strong dashboard should answer clear business questions:
+
+- Where are customers coming from?
+- What actions are they taking?
+- Which channels are performing best?
+- What should the business improve next?
+
+## Portfolio Website
+
+My Quarto website includes:
+
+- Home page
+- Projects page
+- Dashboard page
+- Presentation page
+- Google Analytics page
+- Resume page
+
+## Professional Strengths
+
+- Communication
+- Reliability
+- Customer service
+- Coachability
+- Work ethic
+- Adaptability
+- Professional presentation
+
+## Career Direction
+
+I want to continue growing in roles connected to:
+
+- Finance and banking
+- Customer experience
+- Business analytics
+- Marketing analytics
+- Brand and professional development
+
+## Thank You
+
+Thank you for viewing my IBM 3202 portfolio presentation.

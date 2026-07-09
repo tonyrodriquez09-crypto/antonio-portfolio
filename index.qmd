@@ -1,0 +1,94 @@
+---
+title: "Antonio Rodriquez"
+description: "Business, finance, and marketing analytics portfolio."
+about:
+  template: jolla
+  image: images/profile-placeholder.svg
+  image-shape: round
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/YOUR-GITHUB-USERNAME
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/YOUR-LINKEDIN/
+---
+
+::: {.hero}
+# Antonio Rodriquez
+
+**Business student. Future finance and customer experience professional. Marketing analytics learner.**
+
+I am a Business student at California State Polytechnic University, Pomona building skills in finance, marketing analytics, customer experience, and professional communication. This portfolio highlights my IBM 3202 projects and shows how I connect business strategy, data tools, and real-world customer behavior.
+:::
+
+## Professional Focus
+
+My target audience is prospective employers in **business, banking, finance, customer experience, marketing, and analytics**. I want this website to show that I am professional, coachable, motivated, and ready to keep developing practical business skills.
+
+::: {.section-highlight}
+### Career Objective
+
+My goal is to grow into a role where I can support customers, communicate clearly, solve problems, and use data-driven thinking to help organizations make better decisions. I am especially interested in opportunities that combine finance, customer service, sales, marketing, and business analytics.
+:::
+
+## Skills Snapshot
+
+<span class="badge-soft">Customer Service</span>
+<span class="badge-soft">Professional Communication</span>
+<span class="badge-soft">Sales Mindset</span>
+<span class="badge-soft">Google Analytics 4</span>
+<span class="badge-soft">BigQuery</span>
+<span class="badge-soft">Looker Studio</span>
+<span class="badge-soft">Quarto</span>
+<span class="badge-soft">RStudio</span>
+<span class="badge-soft">Data Visualization</span>
+<span class="badge-soft">Teamwork</span>
+
+## Highlighted Portfolio Areas
+
+::: {layout-ncol=3}
+
+::: {.card}
+### Marketing Analytics
+
+Projects from IBM 3202 covering GA4, website behavior, traffic sources, dashboards, and analytics workflows.
+
+[View Projects](projects.qmd)
+:::
+
+::: {.card}
+### Dashboard Work
+
+A dashboard-focused page explaining how business data can be translated into visual insights for decision-making.
+
+[View Dashboard](dashboard.qmd)
+:::
+
+::: {.card}
+### Technical Presentation
+
+A RevealJS presentation that demonstrates my ability to communicate technical analytics concepts in a professional format.
+
+[View Presentation](presentation.qmd)
+:::
+
+:::
+
+## About Me
+
+I am currently studying Business at Cal Poly Pomona and preparing for professional opportunities after graduation. My background includes customer-facing experience, county work, retail experience, and freelance modeling/brand promotion. These experiences have helped me build confidence, professionalism, discipline, and communication skills.
+
+Outside of school, I am interested in basketball, fitness, fashion, modeling, and cars. These interests have shaped my work ethic and helped me understand the importance of presentation, consistency, and personal branding.
+
+## Selected Achievements
+
+- Built a professional portfolio website using Quarto and GitHub.
+- Completed hands-on IBM 3202 work involving Google Analytics 4, BigQuery, Looker Studio, RStudio, and Quarto.
+- Developed experience in customer service, professional communication, teamwork, and brand presentation.
+- Built a career direction focused on finance, banking, marketing, and customer experience.
+
+::: {.callout-tip}
+## Website Purpose
+This portfolio is designed for prospective employers who want to quickly understand my background, skills, career goals, and selected technical work from IBM 3202.
+:::

@@ -1,0 +1,18 @@
+---
+title: "Marketing Analytics Tools Reflection"
+description: "Connecting GA4, BigQuery, Arrow, Parquet, DuckDB, and Quarto to modern business analytics."
+date: 2026-07-08
+categories: [Marketing Analytics, Data Tools, Reflection]
+---
+
+## Project Overview
+
+IBM 3202 introduced me to several tools used in modern marketing analytics, including Google Analytics 4, BigQuery, Looker Studio, Quarto, Arrow, Parquet, DuckDB, and RStudio.
+
+## What I Learned
+
+Marketing data can become large and complex very quickly. Tools like BigQuery, Arrow, Parquet, and DuckDB help analysts store, query, and report on large datasets more efficiently. Quarto helps turn analysis into professional reports and websites.
+
+## Business Value
+
+These tools help organizations understand customer behavior, improve campaigns, measure performance, and make decisions based on evidence instead of guessing.

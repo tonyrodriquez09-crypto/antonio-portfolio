@@ -1,0 +1,13 @@
+---
+title: "Projects"
+description: "Selected business, marketing analytics, and portfolio projects."
+listing:
+  contents: projects
+  type: grid
+  categories: true
+  sort: "date desc"
+page-layout: full
+---
+
+This page presents selected work from IBM 3202 and related professional development. The projects show my ability to learn business technology tools, explain analytics concepts, and connect data to practical decision-making.
+

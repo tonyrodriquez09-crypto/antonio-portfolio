@@ -1,0 +1,72 @@
+---
+title: "Resume"
+description: "Education, experience, skills, and career goals."
+---
+
+## Antonio Rodriquez
+
+**Business Student | Customer Experience | Finance and Marketing Analytics Interest**
+
+Los Angeles / Pomona, California  
+Email: your.email@example.com  
+LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN/
+
+## Career Objective
+
+Motivated Business student at California State Polytechnic University, Pomona seeking opportunities in finance, banking, customer experience, marketing, and analytics. Interested in roles that value communication, professionalism, problem-solving, and a willingness to learn.
+
+## Education
+
+**California State Polytechnic University, Pomona**  
+Business Student  
+Expected graduation: Update with your expected date
+
+## Experience
+
+### County Temporary Assignment
+
+- Supported public-sector work in a professional environment.
+- Developed reliability, time management, and attention to detail.
+- Gained experience following procedures and working with others in an organized setting.
+
+### Retail / Customer Service Experience
+
+- Assisted customers in a fast-paced retail environment.
+- Practiced communication, product knowledge, and problem-solving.
+- Built skills in professionalism, teamwork, and customer interaction.
+
+### Freelance Modeling and Brand Promotion
+
+- Developed experience with personal branding, presentation, and professional image.
+- Collaborated with brands and creative projects.
+- Built confidence in communication, networking, and representing a brand.
+
+## Technical Skills
+
+- Google Analytics 4
+- BigQuery fundamentals
+- Looker Studio dashboards
+- Quarto websites
+- RStudio basics
+- Data visualization concepts
+- Professional website publishing with GitHub
+
+## Business Skills
+
+- Customer service
+- Professional communication
+- Sales mindset
+- Teamwork
+- Organization
+- Problem-solving
+- Adaptability
+- Work ethic
+
+## Career Interests
+
+- Banking and finance
+- Customer relationship roles
+- Marketing analytics
+- Business development
+- Digital marketing
+- Brand strategy

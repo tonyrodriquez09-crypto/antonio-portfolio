@@ -1,0 +1,43 @@
+---
+title: "Google Analytics"
+description: "Google Analytics 4 concepts and business value."
+---
+
+## Google Analytics 4 Overview
+
+Google Analytics 4 is a digital analytics platform that helps businesses understand how people interact with websites and apps. Unlike older analytics models, GA4 is built around events, which means it tracks specific actions that users take.
+
+## Key Concepts
+
+### Account
+
+The account is the top-level structure in GA4. It usually represents the organization that owns the analytics setup.
+
+### Property
+
+A property is where the data is collected and analyzed. A company may have different properties for different websites, apps, or business units.
+
+### Data Stream
+
+A data stream is the source of data flowing into GA4. For example, a business can have a web data stream for a website or an app data stream for a mobile application.
+
+### Events
+
+Events are user actions such as page views, clicks, file downloads, scrolls, purchases, or form submissions.
+
+### Key Events
+
+Key events are the most important actions for the business. These are often tied to goals such as leads, purchases, signups, or contact form submissions.
+
+## Why GA4 Matters for Business
+
+GA4 helps organizations answer questions like:
+
+- Where are website visitors coming from?
+- Which pages or campaigns are performing well?
+- What actions are users taking before converting?
+- Which channels are helping the business grow?
+
+## My Learning Reflection
+
+Learning GA4 helped me understand how digital activity connects to business decisions. It showed me that customer behavior can be measured, analyzed, and used to improve marketing, website design, and customer experience.

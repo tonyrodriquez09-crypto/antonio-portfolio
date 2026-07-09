@@ -1,0 +1,48 @@
+/*-- scss:defaults --*/
+$primary: #183153;
+$secondary: #2e6f95;
+$body-bg: #f7f9fc;
+$body-color: #1f2937;
+$link-color: #2e6f95;
+$font-family-sans-serif: "Inter", "Aptos", "Segoe UI", Arial, sans-serif;
+$headings-font-weight: 700;
+
+/*-- scss:rules --*/
+.hero {
+  padding: 3rem 2rem;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #183153 0%, #2e6f95 100%);
+  color: white;
+  margin-bottom: 2rem;
+}
+.hero h1 { font-size: 3rem; margin-bottom: 0.25rem; }
+.hero p { font-size: 1.15rem; max-width: 900px; }
+.profile-img {
+  border-radius: 50%;
+  max-width: 220px;
+  border: 6px solid white;
+  box-shadow: 0 12px 30px rgba(0,0,0,.18);
+}
+.card {
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 24px rgba(15,23,42,.06);
+}
+.callout-note, .callout-tip { border-radius: 16px; }
+.badge-soft {
+  display: inline-block;
+  padding: .35rem .7rem;
+  border-radius: 999px;
+  background: #e8f3f7;
+  color: #183153;
+  font-weight: 600;
+  margin: .15rem;
+}
+.section-highlight {
+  background: white;
+  border-radius: 22px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgba(15,23,42,.06);
+  margin: 1rem 0;
+}
+.quarto-title-banner { background: #183153; }

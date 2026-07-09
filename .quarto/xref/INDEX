@@ -1,0 +1,32 @@
+{
+  "presentation.qmd": {
+    "presentation.html": "77973aaf"
+  },
+  "google-analytics.qmd": {
+    "google-analytics.html": "fcd11db9"
+  },
+  "resume.qmd": {
+    "resume.html": "e2a64fad"
+  },
+  "dashboard.qmd": {
+    "dashboard.html": "b0b8ec0e"
+  },
+  "projects/quarto-portfolio-project.qmd": {
+    "quarto-portfolio-project.html": "16798aa3"
+  },
+  "projects/ga4-project.qmd": {
+    "ga4-project.html": "559d4885"
+  },
+  "projects/bigquery-looker-project.qmd": {
+    "bigquery-looker-project.html": "f90ff32a"
+  },
+  "projects/marketing-tools-project.qmd": {
+    "marketing-tools-project.html": "889b4fc4"
+  },
+  "projects.qmd": {
+    "projects.html": "bf2a09cf"
+  },
+  "index.qmd": {
+    "index.html": "e0353b63"
+  }
+}

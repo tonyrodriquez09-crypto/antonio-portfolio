@@ -1,0 +1,52 @@
+---
+title: "Dashboard"
+description: "Dashboard concept for business and marketing analytics."
+---
+
+## Dashboard Purpose
+
+This dashboard page explains how business and marketing data can be transformed into clear visual insights. In IBM 3202, I learned how tools like BigQuery and Looker Studio can help organize data, build charts, and communicate performance metrics.
+
+::: {.callout-note}
+## Optional Final Edit
+If you have a Looker Studio dashboard link or screenshot, place it on this page before submitting. If not, this page still explains the dashboard concept and business purpose.
+:::
+
+## Dashboard Audience
+
+The target audience for this dashboard would be a business manager, marketing team, or customer experience team that wants to understand performance quickly.
+
+## Example Metrics
+
+| Metric | Why It Matters |
+|---|---|
+| Website Users | Shows how many people visited a website or digital platform. |
+| Traffic Source | Helps identify whether users came from search, social, direct, or referral channels. |
+| Engagement Rate | Shows whether users are interacting with the website content. |
+| Key Events | Tracks important actions such as form submissions, clicks, or purchases. |
+| Conversion Rate | Shows how effectively traffic turns into business results. |
+
+## Sample Business Questions
+
+- Which traffic sources bring the most engaged users?
+- Which pages or campaigns are helping customers take action?
+- Where are users dropping off before converting?
+- Which metrics should the business monitor every week?
+
+## Example SQL Concept
+
+```sql
+SELECT
+  traffic_source,
+  COUNT(*) AS total_events,
+  COUNT(DISTINCT user_pseudo_id) AS users
+FROM ga4_events
+GROUP BY traffic_source
+ORDER BY users DESC;
+```
+
+This type of query helps summarize user activity by traffic source so a business can understand where customer attention is coming from.
+
+## Reflection
+
+The biggest lesson I learned from dashboard work is that visuals should not only look good; they should answer business questions. A strong dashboard is simple, organized, and focused on decisions.

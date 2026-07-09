@@ -1,0 +1,22 @@
+---
+title: "Quarto Portfolio Website Project"
+description: "Building a professional website using Quarto and GitHub."
+date: 2026-07-08
+categories: [Quarto, GitHub, Portfolio]
+---
+
+## Project Overview
+
+For the IBM 3202 term project, I constructed a professional portfolio website using Quarto and GitHub. The website includes a home page, projects page, dashboard page, presentation page, Google Analytics page, and resume page.
+
+## Skills Demonstrated
+
+- Creating a multi-page website with Quarto.
+- Organizing navigation for a professional audience.
+- Writing career-focused website content.
+- Using GitHub as part of a publishing workflow.
+- Applying a consistent design and style.
+
+## Business Value
+
+A professional portfolio website helps communicate credibility, skills, and career direction. It gives employers a quick way to review my background, projects, and ability to present work professionally.

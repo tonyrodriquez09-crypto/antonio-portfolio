@@ -1,0 +1,21 @@
+---
+title: "BigQuery and Looker Studio Project"
+description: "Using cloud data and dashboards to support business decision-making."
+date: 2026-07-08
+categories: [BigQuery, Looker Studio, Dashboard]
+---
+
+## Project Overview
+
+This project introduced me to Google BigQuery and Looker Studio. BigQuery is used to store and query large datasets, while Looker Studio helps turn data into dashboards and visual reports.
+
+## Skills Demonstrated
+
+- Understanding how SQL queries can filter, group, and summarize data.
+- Learning how dashboards communicate trends and performance.
+- Connecting raw data to business questions.
+- Explaining results in a way that a non-technical audience can understand.
+
+## Business Value
+
+Dashboards help managers and teams make faster decisions by presenting performance metrics clearly. For marketing and customer experience, dashboards can show traffic sources, conversions, sales patterns, and customer engagement.

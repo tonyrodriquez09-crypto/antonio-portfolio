@@ -1,0 +1,21 @@
+---
+title: "Google Analytics 4 Project"
+description: "Understanding events, data streams, key events, and website behavior in GA4."
+date: 2026-07-08
+categories: [Google Analytics, GA4, Marketing Analytics]
+---
+
+## Project Overview
+
+In this project, I learned how Google Analytics 4 helps organizations understand customer behavior on websites and digital platforms. GA4 focuses on event-based tracking, which means businesses can analyze specific actions such as page views, clicks, scrolls, form submissions, and purchases.
+
+## Skills Demonstrated
+
+- Understanding the difference between GA4 accounts, properties, and data streams.
+- Identifying important customer events and key events.
+- Explaining how GA4 supports marketing decisions.
+- Connecting website behavior data to business outcomes.
+
+## Business Value
+
+GA4 allows companies to understand how people find a website, what content they interact with, and which actions lead toward conversion. This helps businesses improve marketing campaigns, website design, and customer experience.
