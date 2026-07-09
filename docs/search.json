@@ -1,0 +1,366 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Antonio Rodriquez",
+    "section": "",
+    "text": "Business student. Future finance and customer experience professional. Marketing analytics learner.\nI am a Business student at California State Polytechnic University, Pomona building skills in finance, marketing analytics, customer experience, and professional communication. This portfolio highlights my IBM 3202 projects and shows how I connect business strategy, data tools, and real-world customer behavior."
+  },
+  {
+    "objectID": "index.html#professional-focus",
+    "href": "index.html#professional-focus",
+    "title": "Antonio Rodriquez",
+    "section": "Professional Focus",
+    "text": "Professional Focus\nMy target audience is prospective employers in business, banking, finance, customer experience, marketing, and analytics. I want this website to show that I am professional, coachable, motivated, and ready to keep developing practical business skills.\n\nCareer Objective\nMy goal is to grow into a role where I can support customers, communicate clearly, solve problems, and use data-driven thinking to help organizations make better decisions. I am especially interested in opportunities that combine finance, customer service, sales, marketing, and business analytics."
+  },
+  {
+    "objectID": "index.html#skills-snapshot",
+    "href": "index.html#skills-snapshot",
+    "title": "Antonio Rodriquez",
+    "section": "Skills Snapshot",
+    "text": "Skills Snapshot\nCustomer Service Professional Communication Sales Mindset Google Analytics 4 BigQuery Looker Studio Quarto RStudio Data Visualization Teamwork"
+  },
+  {
+    "objectID": "index.html#highlighted-portfolio-areas",
+    "href": "index.html#highlighted-portfolio-areas",
+    "title": "Antonio Rodriquez",
+    "section": "Highlighted Portfolio Areas",
+    "text": "Highlighted Portfolio Areas\n\n\n\nMarketing Analytics\nProjects from IBM 3202 covering GA4, website behavior, traffic sources, dashboards, and analytics workflows.\nView Projects\n\n\nDashboard Work\nA dashboard-focused page explaining how business data can be translated into visual insights for decision-making.\nView Dashboard\n\n\nTechnical Presentation\nA RevealJS presentation that demonstrates my ability to communicate technical analytics concepts in a professional format.\nView Presentation"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Antonio Rodriquez",
+    "section": "About Me",
+    "text": "About Me\nI am currently studying Business at Cal Poly Pomona and preparing for professional opportunities after graduation. My background includes customer-facing experience, county work, retail experience, and freelance modeling/brand promotion. These experiences have helped me build confidence, professionalism, discipline, and communication skills.\nOutside of school, I am interested in basketball, fitness, fashion, modeling, and cars. These interests have shaped my work ethic and helped me understand the importance of presentation, consistency, and personal branding."
+  },
+  {
+    "objectID": "index.html#selected-achievements",
+    "href": "index.html#selected-achievements",
+    "title": "Antonio Rodriquez",
+    "section": "Selected Achievements",
+    "text": "Selected Achievements\n\nBuilt a professional portfolio website using Quarto and GitHub.\nCompleted hands-on IBM 3202 work involving Google Analytics 4, BigQuery, Looker Studio, RStudio, and Quarto.\nDeveloped experience in customer service, professional communication, teamwork, and brand presentation.\nBuilt a career direction focused on finance, banking, marketing, and customer experience.\n\n\n\n\n\n\n\nTipWebsite Purpose\n\n\n\nThis portfolio is designed for prospective employers who want to quickly understand my background, skills, career goals, and selected technical work from IBM 3202."
+  },
+  {
+    "objectID": "projects/marketing-tools-project.html",
+    "href": "projects/marketing-tools-project.html",
+    "title": "Marketing Analytics Tools Reflection",
+    "section": "",
+    "text": "IBM 3202 introduced me to several tools used in modern marketing analytics, including Google Analytics 4, BigQuery, Looker Studio, Quarto, Arrow, Parquet, DuckDB, and RStudio."
+  },
+  {
+    "objectID": "projects/marketing-tools-project.html#project-overview",
+    "href": "projects/marketing-tools-project.html#project-overview",
+    "title": "Marketing Analytics Tools Reflection",
+    "section": "",
+    "text": "IBM 3202 introduced me to several tools used in modern marketing analytics, including Google Analytics 4, BigQuery, Looker Studio, Quarto, Arrow, Parquet, DuckDB, and RStudio."
+  },
+  {
+    "objectID": "projects/marketing-tools-project.html#what-i-learned",
+    "href": "projects/marketing-tools-project.html#what-i-learned",
+    "title": "Marketing Analytics Tools Reflection",
+    "section": "What I Learned",
+    "text": "What I Learned\nMarketing data can become large and complex very quickly. Tools like BigQuery, Arrow, Parquet, and DuckDB help analysts store, query, and report on large datasets more efficiently. Quarto helps turn analysis into professional reports and websites."
+  },
+  {
+    "objectID": "projects/marketing-tools-project.html#business-value",
+    "href": "projects/marketing-tools-project.html#business-value",
+    "title": "Marketing Analytics Tools Reflection",
+    "section": "Business Value",
+    "text": "Business Value\nThese tools help organizations understand customer behavior, improve campaigns, measure performance, and make decisions based on evidence instead of guessing."
+  },
+  {
+    "objectID": "projects/ga4-project.html",
+    "href": "projects/ga4-project.html",
+    "title": "Google Analytics 4 Project",
+    "section": "",
+    "text": "In this project, I learned how Google Analytics 4 helps organizations understand customer behavior on websites and digital platforms. GA4 focuses on event-based tracking, which means businesses can analyze specific actions such as page views, clicks, scrolls, form submissions, and purchases."
+  },
+  {
+    "objectID": "projects/ga4-project.html#project-overview",
+    "href": "projects/ga4-project.html#project-overview",
+    "title": "Google Analytics 4 Project",
+    "section": "",
+    "text": "In this project, I learned how Google Analytics 4 helps organizations understand customer behavior on websites and digital platforms. GA4 focuses on event-based tracking, which means businesses can analyze specific actions such as page views, clicks, scrolls, form submissions, and purchases."
+  },
+  {
+    "objectID": "projects/ga4-project.html#skills-demonstrated",
+    "href": "projects/ga4-project.html#skills-demonstrated",
+    "title": "Google Analytics 4 Project",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\n\nUnderstanding the difference between GA4 accounts, properties, and data streams.\nIdentifying important customer events and key events.\nExplaining how GA4 supports marketing decisions.\nConnecting website behavior data to business outcomes."
+  },
+  {
+    "objectID": "projects/ga4-project.html#business-value",
+    "href": "projects/ga4-project.html#business-value",
+    "title": "Google Analytics 4 Project",
+    "section": "Business Value",
+    "text": "Business Value\nGA4 allows companies to understand how people find a website, what content they interact with, and which actions lead toward conversion. This helps businesses improve marketing campaigns, website design, and customer experience."
+  },
+  {
+    "objectID": "dashboard.html",
+    "href": "dashboard.html",
+    "title": "Dashboard",
+    "section": "",
+    "text": "This dashboard page explains how business and marketing data can be transformed into clear visual insights. In IBM 3202, I learned how tools like BigQuery and Looker Studio can help organize data, build charts, and communicate performance metrics.\n\n\n\n\n\n\nNoteOptional Final Edit\n\n\n\nIf you have a Looker Studio dashboard link or screenshot, place it on this page before submitting. If not, this page still explains the dashboard concept and business purpose."
+  },
+  {
+    "objectID": "dashboard.html#dashboard-purpose",
+    "href": "dashboard.html#dashboard-purpose",
+    "title": "Dashboard",
+    "section": "",
+    "text": "This dashboard page explains how business and marketing data can be transformed into clear visual insights. In IBM 3202, I learned how tools like BigQuery and Looker Studio can help organize data, build charts, and communicate performance metrics.\n\n\n\n\n\n\nNoteOptional Final Edit\n\n\n\nIf you have a Looker Studio dashboard link or screenshot, place it on this page before submitting. If not, this page still explains the dashboard concept and business purpose."
+  },
+  {
+    "objectID": "dashboard.html#dashboard-audience",
+    "href": "dashboard.html#dashboard-audience",
+    "title": "Dashboard",
+    "section": "Dashboard Audience",
+    "text": "Dashboard Audience\nThe target audience for this dashboard would be a business manager, marketing team, or customer experience team that wants to understand performance quickly."
+  },
+  {
+    "objectID": "dashboard.html#example-metrics",
+    "href": "dashboard.html#example-metrics",
+    "title": "Dashboard",
+    "section": "Example Metrics",
+    "text": "Example Metrics\n\n\n\n\n\n\n\nMetric\nWhy It Matters\n\n\n\n\nWebsite Users\nShows how many people visited a website or digital platform.\n\n\nTraffic Source\nHelps identify whether users came from search, social, direct, or referral channels.\n\n\nEngagement Rate\nShows whether users are interacting with the website content.\n\n\nKey Events\nTracks important actions such as form submissions, clicks, or purchases.\n\n\nConversion Rate\nShows how effectively traffic turns into business results."
+  },
+  {
+    "objectID": "dashboard.html#sample-business-questions",
+    "href": "dashboard.html#sample-business-questions",
+    "title": "Dashboard",
+    "section": "Sample Business Questions",
+    "text": "Sample Business Questions\n\nWhich traffic sources bring the most engaged users?\nWhich pages or campaigns are helping customers take action?\nWhere are users dropping off before converting?\nWhich metrics should the business monitor every week?"
+  },
+  {
+    "objectID": "dashboard.html#example-sql-concept",
+    "href": "dashboard.html#example-sql-concept",
+    "title": "Dashboard",
+    "section": "Example SQL Concept",
+    "text": "Example SQL Concept\nSELECT\n  traffic_source,\n  COUNT(*) AS total_events,\n  COUNT(DISTINCT user_pseudo_id) AS users\nFROM ga4_events\nGROUP BY traffic_source\nORDER BY users DESC;\nThis type of query helps summarize user activity by traffic source so a business can understand where customer attention is coming from."
+  },
+  {
+    "objectID": "dashboard.html#reflection",
+    "href": "dashboard.html#reflection",
+    "title": "Dashboard",
+    "section": "Reflection",
+    "text": "Reflection\nThe biggest lesson I learned from dashboard work is that visuals should not only look good; they should answer business questions. A strong dashboard is simple, organized, and focused on decisions."
+  },
+  {
+    "objectID": "google-analytics.html",
+    "href": "google-analytics.html",
+    "title": "Google Analytics",
+    "section": "",
+    "text": "Google Analytics 4 is a digital analytics platform that helps businesses understand how people interact with websites and apps. Unlike older analytics models, GA4 is built around events, which means it tracks specific actions that users take."
+  },
+  {
+    "objectID": "google-analytics.html#google-analytics-4-overview",
+    "href": "google-analytics.html#google-analytics-4-overview",
+    "title": "Google Analytics",
+    "section": "",
+    "text": "Google Analytics 4 is a digital analytics platform that helps businesses understand how people interact with websites and apps. Unlike older analytics models, GA4 is built around events, which means it tracks specific actions that users take."
+  },
+  {
+    "objectID": "google-analytics.html#key-concepts",
+    "href": "google-analytics.html#key-concepts",
+    "title": "Google Analytics",
+    "section": "Key Concepts",
+    "text": "Key Concepts\n\nAccount\nThe account is the top-level structure in GA4. It usually represents the organization that owns the analytics setup.\n\n\nProperty\nA property is where the data is collected and analyzed. A company may have different properties for different websites, apps, or business units.\n\n\nData Stream\nA data stream is the source of data flowing into GA4. For example, a business can have a web data stream for a website or an app data stream for a mobile application.\n\n\nEvents\nEvents are user actions such as page views, clicks, file downloads, scrolls, purchases, or form submissions.\n\n\nKey Events\nKey events are the most important actions for the business. These are often tied to goals such as leads, purchases, signups, or contact form submissions."
+  },
+  {
+    "objectID": "google-analytics.html#why-ga4-matters-for-business",
+    "href": "google-analytics.html#why-ga4-matters-for-business",
+    "title": "Google Analytics",
+    "section": "Why GA4 Matters for Business",
+    "text": "Why GA4 Matters for Business\nGA4 helps organizations answer questions like:\n\nWhere are website visitors coming from?\nWhich pages or campaigns are performing well?\nWhat actions are users taking before converting?\nWhich channels are helping the business grow?"
+  },
+  {
+    "objectID": "google-analytics.html#my-learning-reflection",
+    "href": "google-analytics.html#my-learning-reflection",
+    "title": "Google Analytics",
+    "section": "My Learning Reflection",
+    "text": "My Learning Reflection\nLearning GA4 helped me understand how digital activity connects to business decisions. It showed me that customer behavior can be measured, analyzed, and used to improve marketing, website design, and customer experience."
+  },
+  {
+    "objectID": "presentation.html#about-me",
+    "href": "presentation.html#about-me",
+    "title": "IBM 3202 Portfolio Presentation",
+    "section": "About Me",
+    "text": "About Me\n\nBusiness student at Cal Poly Pomona\nInterested in finance, banking, customer experience, and marketing analytics\nBuilding skills in professional communication, data tools, and portfolio presentation"
+  },
+  {
+    "objectID": "presentation.html#website-purpose",
+    "href": "presentation.html#website-purpose",
+    "title": "IBM 3202 Portfolio Presentation",
+    "section": "Website Purpose",
+    "text": "Website Purpose\nThis portfolio website is designed for prospective employers who want to understand my:\n\nBackground\nCareer goals\nTechnical projects\nBusiness skills\nProfessional strengths"
+  },
+  {
+    "objectID": "presentation.html#ibm-3202-skills",
+    "href": "presentation.html#ibm-3202-skills",
+    "title": "IBM 3202 Portfolio Presentation",
+    "section": "IBM 3202 Skills",
+    "text": "IBM 3202 Skills\n\nGoogle Analytics 4\nBigQuery basics\nLooker Studio dashboards\nQuarto website development\nRStudio and reproducible reports\nMarketing analytics concepts"
+  },
+  {
+    "objectID": "presentation.html#google-analytics-4",
+    "href": "presentation.html#google-analytics-4",
+    "title": "IBM 3202 Portfolio Presentation",
+    "section": "Google Analytics 4",
+    "text": "Google Analytics 4\nGA4 helps businesses understand digital customer behavior through event-based tracking.\nImportant GA4 concepts include:\n\nAccounts\nProperties\nData streams\nEvents\nKey events"
+  },
+  {
+    "objectID": "presentation.html#dashboard-thinking",
+    "href": "presentation.html#dashboard-thinking",
+    "title": "IBM 3202 Portfolio Presentation",
+    "section": "Dashboard Thinking",
+    "text": "Dashboard Thinking\nA strong dashboard should answer clear business questions:\n\nWhere are customers coming from?\nWhat actions are they taking?\nWhich channels are performing best?\nWhat should the business improve next?"
+  },
+  {
+    "objectID": "presentation.html#portfolio-website",
+    "href": "presentation.html#portfolio-website",
+    "title": "IBM 3202 Portfolio Presentation",
+    "section": "Portfolio Website",
+    "text": "Portfolio Website\nMy Quarto website includes:\n\nHome page\nProjects page\nDashboard page\nPresentation page\nGoogle Analytics page\nResume page"
+  },
+  {
+    "objectID": "presentation.html#professional-strengths",
+    "href": "presentation.html#professional-strengths",
+    "title": "IBM 3202 Portfolio Presentation",
+    "section": "Professional Strengths",
+    "text": "Professional Strengths\n\nCommunication\nReliability\nCustomer service\nCoachability\nWork ethic\nAdaptability\nProfessional presentation"
+  },
+  {
+    "objectID": "presentation.html#career-direction",
+    "href": "presentation.html#career-direction",
+    "title": "IBM 3202 Portfolio Presentation",
+    "section": "Career Direction",
+    "text": "Career Direction\nI want to continue growing in roles connected to:\n\nFinance and banking\nCustomer experience\nBusiness analytics\nMarketing analytics\nBrand and professional development"
+  },
+  {
+    "objectID": "presentation.html#thank-you",
+    "href": "presentation.html#thank-you",
+    "title": "IBM 3202 Portfolio Presentation",
+    "section": "Thank You",
+    "text": "Thank You\nThank you for viewing my IBM 3202 portfolio presentation."
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Business Student | Customer Experience | Finance and Marketing Analytics Interest\nLos Angeles / Pomona, California\nEmail: your.email@example.com\nLinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN/"
+  },
+  {
+    "objectID": "resume.html#antonio-rodriquez",
+    "href": "resume.html#antonio-rodriquez",
+    "title": "Resume",
+    "section": "",
+    "text": "Business Student | Customer Experience | Finance and Marketing Analytics Interest\nLos Angeles / Pomona, California\nEmail: your.email@example.com\nLinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN/"
+  },
+  {
+    "objectID": "resume.html#career-objective",
+    "href": "resume.html#career-objective",
+    "title": "Resume",
+    "section": "Career Objective",
+    "text": "Career Objective\nMotivated Business student at California State Polytechnic University, Pomona seeking opportunities in finance, banking, customer experience, marketing, and analytics. Interested in roles that value communication, professionalism, problem-solving, and a willingness to learn."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\nCalifornia State Polytechnic University, Pomona\nBusiness Student\nExpected graduation: Update with your expected date"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\nCounty Temporary Assignment\n\nSupported public-sector work in a professional environment.\nDeveloped reliability, time management, and attention to detail.\nGained experience following procedures and working with others in an organized setting.\n\n\n\nRetail / Customer Service Experience\n\nAssisted customers in a fast-paced retail environment.\nPracticed communication, product knowledge, and problem-solving.\nBuilt skills in professionalism, teamwork, and customer interaction.\n\n\n\nFreelance Modeling and Brand Promotion\n\nDeveloped experience with personal branding, presentation, and professional image.\nCollaborated with brands and creative projects.\nBuilt confidence in communication, networking, and representing a brand."
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Resume",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\nGoogle Analytics 4\nBigQuery fundamentals\nLooker Studio dashboards\nQuarto websites\nRStudio basics\nData visualization concepts\nProfessional website publishing with GitHub"
+  },
+  {
+    "objectID": "resume.html#business-skills",
+    "href": "resume.html#business-skills",
+    "title": "Resume",
+    "section": "Business Skills",
+    "text": "Business Skills\n\nCustomer service\nProfessional communication\nSales mindset\nTeamwork\nOrganization\nProblem-solving\nAdaptability\nWork ethic"
+  },
+  {
+    "objectID": "resume.html#career-interests",
+    "href": "resume.html#career-interests",
+    "title": "Resume",
+    "section": "Career Interests",
+    "text": "Career Interests\n\nBanking and finance\nCustomer relationship roles\nMarketing analytics\nBusiness development\nDigital marketing\nBrand strategy"
+  },
+  {
+    "objectID": "projects/quarto-portfolio-project.html",
+    "href": "projects/quarto-portfolio-project.html",
+    "title": "Quarto Portfolio Website Project",
+    "section": "",
+    "text": "For the IBM 3202 term project, I constructed a professional portfolio website using Quarto and GitHub. The website includes a home page, projects page, dashboard page, presentation page, Google Analytics page, and resume page."
+  },
+  {
+    "objectID": "projects/quarto-portfolio-project.html#project-overview",
+    "href": "projects/quarto-portfolio-project.html#project-overview",
+    "title": "Quarto Portfolio Website Project",
+    "section": "",
+    "text": "For the IBM 3202 term project, I constructed a professional portfolio website using Quarto and GitHub. The website includes a home page, projects page, dashboard page, presentation page, Google Analytics page, and resume page."
+  },
+  {
+    "objectID": "projects/quarto-portfolio-project.html#skills-demonstrated",
+    "href": "projects/quarto-portfolio-project.html#skills-demonstrated",
+    "title": "Quarto Portfolio Website Project",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\n\nCreating a multi-page website with Quarto.\nOrganizing navigation for a professional audience.\nWriting career-focused website content.\nUsing GitHub as part of a publishing workflow.\nApplying a consistent design and style."
+  },
+  {
+    "objectID": "projects/quarto-portfolio-project.html#business-value",
+    "href": "projects/quarto-portfolio-project.html#business-value",
+    "title": "Quarto Portfolio Website Project",
+    "section": "Business Value",
+    "text": "Business Value\nA professional portfolio website helps communicate credibility, skills, and career direction. It gives employers a quick way to review my background, projects, and ability to present work professionally."
+  },
+  {
+    "objectID": "projects/bigquery-looker-project.html",
+    "href": "projects/bigquery-looker-project.html",
+    "title": "BigQuery and Looker Studio Project",
+    "section": "",
+    "text": "This project introduced me to Google BigQuery and Looker Studio. BigQuery is used to store and query large datasets, while Looker Studio helps turn data into dashboards and visual reports."
+  },
+  {
+    "objectID": "projects/bigquery-looker-project.html#project-overview",
+    "href": "projects/bigquery-looker-project.html#project-overview",
+    "title": "BigQuery and Looker Studio Project",
+    "section": "",
+    "text": "This project introduced me to Google BigQuery and Looker Studio. BigQuery is used to store and query large datasets, while Looker Studio helps turn data into dashboards and visual reports."
+  },
+  {
+    "objectID": "projects/bigquery-looker-project.html#skills-demonstrated",
+    "href": "projects/bigquery-looker-project.html#skills-demonstrated",
+    "title": "BigQuery and Looker Studio Project",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\n\nUnderstanding how SQL queries can filter, group, and summarize data.\nLearning how dashboards communicate trends and performance.\nConnecting raw data to business questions.\nExplaining results in a way that a non-technical audience can understand."
+  },
+  {
+    "objectID": "projects/bigquery-looker-project.html#business-value",
+    "href": "projects/bigquery-looker-project.html#business-value",
+    "title": "BigQuery and Looker Studio Project",
+    "section": "Business Value",
+    "text": "Business Value\nDashboards help managers and teams make faster decisions by presenting performance metrics clearly. For marketing and customer experience, dashboards can show traffic sources, conversions, sales patterns, and customer engagement."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "This page presents selected work from IBM 3202 and related professional development. The projects show my ability to learn business technology tools, explain analytics concepts, and connect data to practical decision-making.\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto Portfolio Website Project\n\n\n\nQuarto\n\nGitHub\n\nPortfolio\n\n\n\nBuilding a professional website using Quarto and GitHub.\n\n\n\n\n\n\nJul 8, 2026\n\n\n\n\n\n\n\n\n\n\n\nGoogle Analytics 4 Project\n\n\n\nGoogle Analytics\n\nGA4\n\nMarketing Analytics\n\n\n\nUnderstanding events, data streams, key events, and website behavior in GA4.\n\n\n\n\n\n\nJul 8, 2026\n\n\n\n\n\n\n\n\n\n\n\nBigQuery and Looker Studio Project\n\n\n\nBigQuery\n\nLooker Studio\n\nDashboard\n\n\n\nUsing cloud data and dashboards to support business decision-making.\n\n\n\n\n\n\nJul 8, 2026\n\n\n\n\n\n\n\n\n\n\n\nMarketing Analytics Tools Reflection\n\n\n\nMarketing Analytics\n\nData Tools\n\nReflection\n\n\n\nConnecting GA4, BigQuery, Arrow, Parquet, DuckDB, and Quarto to modern business analytics.\n\n\n\n\n\n\nJul 8, 2026\n\n\n\n\n\n\nNo matching items"
+  }
+]
